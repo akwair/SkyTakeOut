@@ -1,0 +1,90 @@
+# Maven build output
+**/target/
+
+# Eclipse metadata
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+/.idea/
+/*.iws
+/*.iml
+/*.ipr
+
+# VS Code
+.vscode/
+
+# Maven wrapper - DO NOT ignore the wrapper directory or scripts if you want reproducible builds.
+# (Keep mvnw and .mvn committed). If you intentionally don't use the wrapper, you can ignore them.
+# .mvn/
+# mvnw
+# mvnw.cmd
+
+# packaged archives
+*.jar
+*.war
+*.ear
+*.nar
+
+# compiled classes
+*.class
+
+# dependency reduced pom created by some plugins
+dependency-reduced-pom.xml
+
+# spring-boot repackage original artifact
+**/target/*-original.jar
+
+# ========== OS files ==========
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ========== Logs / temp ==========
+*.log
+logs/
+hs_err_pid*
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ========== IDE / Tooling caches ==========
+# IntelliJ caches / workspace (already ignored .idea above, but some caches may be created)
+out/
+.idea_modules/
+
+# Gradle (if ever used)
+.gradle/
+build/
+
+# Node (if frontend added later)
+node_modules/
+
+# Environment / secrets
+.env
+.env.*.local
+*.secret
+*.keystore
+*.jks
+
+# Coverage / reports
+coverage/
+*.lcov
+jacoco.exec
+site/
+
+# Misc
+.recentlyUsed
+*.swp
+*.swo
